@@ -1,10 +1,10 @@
-Visualization of Hadoop file with Hue
+# Visualization of Hadoop file with Hue
 
-1. Installed Virtual Box and Cloudera:
+## 1. Installed Virtual Box and Cloudera:
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-1/cloudera_install.png)
 
-2. Created the /user/cloudera/Brett directory:
+## 2. Created the /user/cloudera/Brett directory:
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-1/create_brett_directory.png)
 
