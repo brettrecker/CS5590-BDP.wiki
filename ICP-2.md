@@ -2,6 +2,8 @@
 
 Source Code:
 
+[wordCount.java](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-2/Code/WordCount.java)
+
 Running wordCount.jar:
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-2/Screenshots/running_jar_1.png)
@@ -12,7 +14,7 @@ Output:
 
 Source Code:
 
-Running wordCount.jar:
+Running aWord.jar:
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-2/Screenshots/running_jar_2.png)
 
@@ -22,8 +24,8 @@ Bonus Question. Determine the prime number in input and print number only once
 
 Source Code:
 
-Running wordCount.jar:
+Running primeNumber.jar:
 
-![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-2/Screenshots/running_jar_1.png)
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-2/Screenshots/extra_jar_running.png)
 
 Output: 
