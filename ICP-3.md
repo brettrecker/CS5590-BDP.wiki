@@ -3,7 +3,9 @@
 Created the MatrixMultiply, Map, and Reduce classes in Eclipse:
 
 [MatrixMultiply.java](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-3/Source%20Code/MatrixMultiply.java)
+
 [Map.java](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-3/Source%20Code/Map.java)
+
 [Reduce.java](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-3/Source%20Code/Reduce.java)
 
 Added the M.txt and N.txt to HDFS:
