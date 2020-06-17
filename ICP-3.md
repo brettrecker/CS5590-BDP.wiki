@@ -8,8 +8,9 @@ Created the MatrixMultiply, Map, and Reduce classes in Eclipse:
 
 Added the M.txt and N.txt to HDFS:
 
-[https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-3/Input/M.txt](M.txt)
-[https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-3/Input/N.txt](N.txt)
+[M.txt](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-3/Input/M.txt)
+
+[N.txt](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-3/Input/N.txt)
 
 I exported the Java classes into the MatrixMultiply.jar and ran this using my input files:
 
