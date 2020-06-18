@@ -55,3 +55,24 @@ f. Which country got medals for Shooting, year wise classification?
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/olympic_query_5_1.png)
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/olympic_query_5_2.png)
+
+3. Create Hive Tables and Perform Queries for Use Case based on MovieLens dataset which has 3 datasets as movies, users and ratings.
+
+a. Create 3 tables called movies, ratings and users. Load the data into tables
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/create_load_movies.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/create_load_users.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/create_load_ratings.png)
+
+b. List all movies with genre of movie is “Action” and “Drama”
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/movies_action_drama.png)
+
+c. List movie ids of all movies with rating equal to 5.
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/ratings_greater_5.png)
+
+d. Find top 11 average rated "Action" movies with descending order of rating.
+
