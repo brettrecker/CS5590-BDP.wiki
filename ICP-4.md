@@ -1,5 +1,7 @@
 # 1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data.
 
+***
+
 ### a. Create petrol table and load data.  Also shows query 1 (SELECT distributer_name, SUM(vol_OUT) FROM petrol GROUP BY distributer_name;)
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/create_load_petrol_query_1.png)
@@ -28,7 +30,11 @@
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/petrol_query_6_distribute_by.png)
 
+***
+
 # 2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data.
+
+***
 
 ### a. Create Olympic table and load data:
 
@@ -56,7 +62,11 @@
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/olympic_query_5_2.png)
 
+***
+
 # 3. Create Hive Tables and Perform Queries for Use Case based on MovieLens dataset which has 3 datasets as movies, users and ratings.
+
+***
 
 ### a. Create 3 tables called movies, ratings and users. Load the data into tables
 
