@@ -86,3 +86,4 @@
 
 ### d. Find top 11 average rated "Action" movies with descending order of rating.
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-4/Screenshots/movies_action_rating_5.png)
