@@ -6,8 +6,8 @@
 
 ## Next, in a new terminal, I created the employee keyspace:
 
-### cqlsh> create keyspace employee with replication={'class':'SimpleStrategy', 'replication_factor':1};
-### cqlsh> use employee;
+cqlsh> create keyspace employee with replication={'class':'SimpleStrategy', 'replication_factor':1};
+cqlsh> use employee;
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-7/Screenshots/create_employee_keyspace.png)
 
