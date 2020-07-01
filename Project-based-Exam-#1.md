@@ -12,7 +12,7 @@
 
 **Project Link - [Youtube Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/2.%20Youtube)**
 
-**Wiki Link -**
+**Wiki Link - [Youtube Data Set](https://github.com/gabriellawillis/BigData/wiki/Exam-1---Part-2:-Youtube)**
 
 # USE-CASE-3.) Hive Superhero Dataset
 
