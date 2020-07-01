@@ -10,7 +10,7 @@
 
 ### Gabriella Willis
 
-**Project Link - [youtube_data_set_project](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/2.%20Youtube)**
+**Project Link - [Youtube Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/2.%20Youtube)**
 
 **Wiki Link -**
 
@@ -18,7 +18,7 @@
 
 ### Elizabeth Nastoff
 
-**Project Link - [hive_superhero_project](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)**
+**Project Link - [Hive Superhero Dataset](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)**
 
 **Wiki Link -** 
 
