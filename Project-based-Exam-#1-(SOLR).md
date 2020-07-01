@@ -120,7 +120,7 @@
 
 ### b. Explain the usage of the project in today’s World.
 
-This type of analysis could be used by streaming services such as Netflix to determine which episodes have already been watched by a user.  Also, this would be helpful in suggesting additional episodes to watch or other shows with the same directors/writers.
+**This type of analysis could be used by streaming services such as Netflix to determine which episodes have already been watched by a user.  Also, this would be helpful in suggesting additional episodes to watch or other shows with the same directors/writers.**
 
 ### c. Mention the portion of the project clearly which you have worked.
 
