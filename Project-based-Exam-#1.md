@@ -24,6 +24,8 @@
 
 # USE-CASE-4.) SOLR Seinfeld Dataset
 
+### Brett Recker
+
 ### Technologies Used:
 
 * VirtualBox
