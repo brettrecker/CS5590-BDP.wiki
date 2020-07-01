@@ -4,7 +4,7 @@
 
 **Project Link - [Facebook Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/1.%20Facebook)**
 
-**Wiki Link -**
+**Wiki Link - [Facebook Data Set](https://github.com/uyendang/CS5590---Big-Data-Programming/wiki/Project-1)**
 
 # USE-CASE-2.) YouTube Top 10 Videos
 
