@@ -15,7 +15,8 @@ Field Types added:
 <field name="AirDate" type="text_general" indexed="true" stored="true" />
 <field name="Writers" type="text_general" indexed="true" stored="true" />
 <field name="Director" type="text_general" indexed="true" stored="true" />
-<field name="SEID" type="text_general" indexed="true" stored="true" />```
+<field name="SEID" type="text_general" indexed="true" stored="true" />
+```
 
 2. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.).  Use your innovation to think out of box.  Implement at least 5 nested queries among the 10.
 
