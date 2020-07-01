@@ -1,6 +1,6 @@
 # USE-CASE-1.) Facebook Common Friends
 
-_ ### Uyen Dang _
+### Uyen Dang
 
 **Project Link -[Facebook Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/1.%20Facebook)**
 
@@ -8,7 +8,7 @@ _ ### Uyen Dang _
 
 # USE-CASE-2.) YouTube Top 10 Videos
 
-_### Gabriella Willis_
+### Gabriella Willis
 
 **Project Link - [Youtube Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/2.%20Youtube)**
 
@@ -16,7 +16,7 @@ _### Gabriella Willis_
 
 # USE-CASE-3.) Hive Superhero Dataset
 
-_### Elizabeth Nastoff_
+### Elizabeth Nastoff
 
 **Project Link - [Hive Superhero Dataset](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)**
 
