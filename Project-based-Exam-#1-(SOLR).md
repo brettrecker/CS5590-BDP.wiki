@@ -8,6 +8,7 @@ I created the seinfeld instance and collection.  This included updating the sche
 
 Field Types added:
 
+{code}
 <field name="id" type="int" indexed="true" stored="true" required="true" multiValued="false" /> 
 <field name="Season" type="long" indexed="true" stored="true" />
 <field name="EpisodeNo" type="float" indexed="true" stored="true" />
@@ -16,6 +17,7 @@ Field Types added:
 <field name="Writers" type="text_general" indexed="true" stored="true" />
 <field name="Director" type="text_general" indexed="true" stored="true" />
 <field name="SEID" type="text_general" indexed="true" stored="true" />
+{code}
 
 2. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.).  Use your innovation to think out of box.  Implement at least 5 nested queries among the 10.
 
