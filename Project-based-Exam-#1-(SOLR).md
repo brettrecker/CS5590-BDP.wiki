@@ -114,12 +114,12 @@
 
 ## 4. Explain the following questions in the context of your final class project. (Mandatory for all students individually)
 
-### a.Explain the idea of your project briefly.
+### a. Explain the idea of your project briefly.
 
-### b.Explain the usage of the project in today’s World.
+### b. Explain the usage of the project in today’s World.
 
-### c.Mention the portion of the project clearly which you have worked.
+### c. Mention the portion of the project clearly which you have worked.
 
-### d.What challenges you faced during the development process.
+### d. What challenges you faced during the development process.
 
-### e.Explain the milestones of your project and briefly discuss how did you integrate your part with other team member work and what issues you faced e.g. compatibility.
+### e. Explain the milestones of your project and briefly discuss how did you integrate your part with other team member work and what issues you faced e.g. compatibility.
