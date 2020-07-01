@@ -111,3 +111,13 @@
 [query_output_10](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q10_title_not_the_asc_title.txt)
 
 ***
+
+## 1.Explain the idea of your project briefly.
+
+## 2.Explain the usage of the project in today’s World.
+
+## 3.Mention the portion of the project clearly which you have worked.
+
+## 4.What challenges you faced during the development process.
+
+## 5.Explain the milestones of your project and briefly discuss how did you integrate your part with other team member work and what issues you faced e.g. compatibility.
