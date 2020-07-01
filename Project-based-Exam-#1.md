@@ -26,7 +26,11 @@
 
 ### Technologies Used:
 
-VirtualBox, Cloudera, SORL, GitHub
+* VirtualBox
+* Cloudera
+* SORL
+* Kaggle
+* GitHub
 
 ### SOLR:
 
