@@ -4,6 +4,7 @@
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/1_creating_seinfeld_and_updating_schema.png)
 
+[updated_schema.xml](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/schema.xml)
 **Field Types added:**
 
 ```<field name="id" type="int" indexed="true" stored="true" required="true" multiValued="false" />
@@ -16,9 +17,53 @@
 <field name="SEID" type="text_general" indexed="true" stored="true" />
 ```
 
+**Then, I imported the Seinfeld episode data to my newly created collection:**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/2_importing_data.png)
+
 ***
 
 ## 2. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.).  Use your innovation to think out of box.  Implement at least 5 nested queries among the 10.
+
+**1. Season One episodes that were directed by Tom and written by Jerry:**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q1_season_one_tom_jerry.png)
+
+**2. Episodes with an Airdate of December 1991 (using proximity searching).**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q2_airdate_dec_1991.png)
+
+**3. Episodes from Season Seven that were not directed by Tom.**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q3_season_7_not_tom.png)
+
+**4. Fuzzy Logic Search on Title with "good" and a 75% match.**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q4_fuzzy_title_good.png)
+
+**5. Fuzzy Logic Search on Title with "good" and a 75% match and excluding Season One episodes.**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q5_fuzzy_title_good_not_season_1.png)
+
+**6. Fuzzy Logic Search on Title with a 75% match for "Jerry" OR "Seinfeld".**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q6_fuzzy_75_jerry_seinfeld_title.png)
+
+**7. Episodes with an AirDate of 1995 and written by Bruce.**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q7_airdate_1995_writer_bruce.png)
+
+**8. Episodes written by David or Jerry and Directed by Tom.**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q8_write_david_or_jerry_director_tom.png)
+
+**9. Episode numbers NOT between five and ten AND seasons NOT between one and five.**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q9_episode_not_5_10_season_not_1_5.png)
+
+**10. Episode Titles that do not include "The" and in ascending order of the title.**
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/q10_title_not_the_asc_title.png)
 
 ***
 
