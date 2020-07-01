@@ -24,6 +24,10 @@
 
 # USE-CASE-4.) SOLR Seinfeld Dataset
 
+### Technologies Used:
+
+VirtualBox, Cloudera, SORL, GitHub 
+
 ## 1. Create a Solr Collection including our own Field Types:
 
 **I created the seinfeld instance and collection.  This included updating the schema.xml file with my own fields:**
