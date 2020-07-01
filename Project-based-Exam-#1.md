@@ -1,3 +1,15 @@
+USE-CASE-1.) Facebook Common Friends
+USE-CASE-2.) YouTube Top 10 Videos
+Gabriella Willis
+Project Link - [youtube_data_set_project](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/2.%20Youtube)
+
+USE-CASE-3.) Hive Superhero Dataset
+Elizabeth Nastoff
+
+Project Link - [hive_superhero_project](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)
+
+USE-CASE-4.) 
+
 ## 1. Create a Solr Collection including our own Field Types:
 
 **I created the seinfeld instance and collection.  This included updating the schema.xml file with my own fields:**
