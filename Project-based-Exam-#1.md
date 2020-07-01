@@ -32,7 +32,7 @@
 * Kaggle
 * GitHub
 
-### SOLR:
+### About SOLR:
 
 * Created by Yonik Seeley for CNET
 * Enterprise Search platform for Apache Lucene
