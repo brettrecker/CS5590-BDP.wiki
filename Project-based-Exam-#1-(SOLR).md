@@ -116,10 +116,20 @@
 
 ### a. Explain the idea of your project briefly.
 
+**For this project, I used SOLR to review the Seinfeld Episodes data set.  I was interested mainly in the writers and directors of the episodes as well as the different air dates.**
+
 ### b. Explain the usage of the project in today’s World.
+
+This type of analysis could be used by streaming services such as Netflix to determine which episodes have already been watched by a user.  Also, this would be helpful in suggesting additional episodes to watch or other shows with the same directors/writers.
 
 ### c. Mention the portion of the project clearly which you have worked.
 
+**I completed the SOLR use case using the Seinfeld dataset:**
+
+[Kaggle Seinfeld Data Set](https://www.kaggle.com/thec03u5/seinfeld-chronicles/data)
+
+**This is described in my wiki above.**
+
 ### d. What challenges you faced during the development process.
 
-### e. Explain the milestones of your project and briefly discuss how did you integrate your part with other team member work and what issues you faced e.g. compatibility.
+**The main issues I faced were defined the field types to the correct data type.  Once this was completed, I was able to easily query and review the episode data.**
