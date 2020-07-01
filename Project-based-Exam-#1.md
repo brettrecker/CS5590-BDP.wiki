@@ -1,6 +1,6 @@
 # USE-CASE-1.) Facebook Common Friends
 
-_### Uyen Dang_
+_ ### Uyen Dang _
 
 **Project Link -[Facebook Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/1.%20Facebook)**
 
