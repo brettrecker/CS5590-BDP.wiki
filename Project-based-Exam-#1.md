@@ -1,8 +1,8 @@
 # USE-CASE-1.) Facebook Common Friends
 
-**Project Link - **
+**Project Link -**
 
-**Wiki Link - **
+**Wiki Link -**
 
 # USE-CASE-2.) YouTube Top 10 Videos
 
@@ -10,7 +10,7 @@
 
 **Project Link - [youtube_data_set_project](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/2.%20Youtube)**
 
-**Wiki Link - **
+**Wiki Link -**
 
 # USE-CASE-3.) Hive Superhero Dataset
 
