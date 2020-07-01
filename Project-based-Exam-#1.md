@@ -14,15 +14,15 @@
 
 **Wiki Link - [Youtube Data Set](https://github.com/gabriellawillis/BigData/wiki/Exam-1---Part-2:-Youtube)**
 
-# USE-CASE-3.) Hive Superhero Dataset
+# USE-CASE-3.) Hive Superhero Data Set
 
 ### Elizabeth Nastoff
 
-**Project Link - [Hive Superhero Dataset](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)**
+**Project Link - [Hive Superhero Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)**
 
-**Wiki Link -** 
+**Wiki Link - [Hive Superhero Data Set](https://github.com/elizabeth-nastoff/Exam-Project-1) ** 
 
-# USE-CASE-4.) SOLR Seinfeld Dataset
+# USE-CASE-4.) SOLR Seinfeld Data Set
 
 ### Brett Recker
 
@@ -68,7 +68,7 @@
 
 ***
 
-## 2. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.).  Use your innovation to think out of box.  Implement at least 5 nested queries among the 10.
+## 2. Perform 10 intuitive questions in Data Set (e.g.: pattern recognition, topic discussion, most important terms, etc.).  Use your innovation to think out of box.  Implement at least 5 nested queries among the 10.
 
 **1. Season One episodes that were directed by Tom and written by Jerry:**
 
@@ -168,7 +168,7 @@
 
 ### c. Mention the portion of the project clearly which you have worked.
 
-**I completed the SOLR use case using the Seinfeld dataset:**
+**I completed the SOLR use case using the Seinfeld data Set:**
 
 [Kaggle Seinfeld Data Set](https://www.kaggle.com/thec03u5/seinfeld-chronicles/data)
 
