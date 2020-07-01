@@ -1,12 +1,12 @@
 ## 1. Create a Solr Collection including our own Field Types:
 
-I created the seinfeld instance and collection.  This included updating the schema.xml file with my own fields:
+**I created the seinfeld instance and collection.  This included updating the schema.xml file with my own fields:**
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/1_creating_seinfeld_and_updating_schema.png)
 
 [updated_schema.xml](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/schema.xml)
 
-Field Types added:
+**Field Types added:**
 
 ```<field name="id" type="int" indexed="true" stored="true" required="true" multiValued="false" />
 <field name="Season" type="long" indexed="true" stored="true" />
