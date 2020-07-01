@@ -70,5 +70,44 @@
 
 ## 3. Record the time execution for the queries.
 
+**1. Season One episodes that were directed by Tom and written by Jerry:**
+
+[query_output_1](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q1_season_one_director_tom_jerry.txt)
+
+**2. Episodes with an Airdate of December 1991 (using proximity searching).**
+
+[query_output_2](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q2_airdate_dec_1991.txt)
+
+**3. Episodes from Season Seven that were not directed by Tom.**
+
+[query_output_3](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q3_season_7_not_tom.txt)
+
+**4. Fuzzy Logic Search on Title with "good" and a 75% match.**
+
+[query_output_4](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q4_fuzzy_title_good.txt)
+
+**5. Fuzzy Logic Search on Title with "good" and a 75% match and excluding Season One episodes.**
+
+[query_output_5](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q5_fuzzy_title_good_not_season_1.txt)
+
+**6. Fuzzy Logic Search on Title with a 75% match for "Jerry" OR "Seinfeld".**
+
+[query_output_6](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q6_fuzzy_75_jerry_seinfeld_title.txt)
+
+**7. Episodes with an AirDate of 1995 and written by Bruce.**
+
+[query_output_7](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q7_airdate_1995_writer_bruce.txt)
+
+**8. Episodes written by David or Jerry and Directed by Tom.**
+
+[query_output_8](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q8_write_david_or_jerry_director_tom.txt)
+
+**9. Episode numbers NOT between five and ten AND seasons NOT between one and five.**
+
+[query_output_9](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q9_episode_not_5_10_season_not_1_5.txt)
+
+**10. Episode Titles that do not include "The" and in ascending order of the title.**
+
+[query_output_10](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/q10_title_not_the_asc_title.txt)
 
 ***
