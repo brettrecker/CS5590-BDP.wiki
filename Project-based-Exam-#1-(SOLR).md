@@ -3,7 +3,6 @@
 I created the seinfeld instance and collection.  This included updating the schema.xml file with my own fields:
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Screenshots/1_creating_seinfeld_and_updating_schema.png)
-
 [updated_schema.xml](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%201/Output/schema.xml)
 
 Field Types added:
