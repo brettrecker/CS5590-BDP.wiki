@@ -8,8 +8,8 @@ I created the seinfeld instance and collection.  This included updating the sche
 
 Field Types added:
 
-`<field name="id" type="int" indexed="true" stored="true" required="true" multiValued="false" /> 
-<field name="Season" type="long" indexed="true" stored="true" />
+`<field name="id" type="int" indexed="true" stored="true" required="true" multiValued="false" /> <br>
+<field name="Season" type="long" indexed="true" stored="true" /> <br>
 <field name="EpisodeNo" type="float" indexed="true" stored="true" />
 <field name="Title" type="text_general" indexed="true" stored="true" />
 <field name="AirDate" type="text_general" indexed="true" stored="true" />
