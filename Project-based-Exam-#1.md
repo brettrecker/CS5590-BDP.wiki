@@ -12,7 +12,7 @@ Elizabeth Nastoff
 
 Project Link - [hive_superhero_project](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)
 
-# USE-CASE-4.) 
+# USE-CASE-4.) SOLR Seinfeld Dataset
 
 ## 1. Create a Solr Collection including our own Field Types:
 
