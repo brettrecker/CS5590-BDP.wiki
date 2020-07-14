@@ -1,0 +1,15 @@
+1.) Spark Programming
+
+Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count).
+
+A.) I upgraded my Java version on my local machine, downloaded and installed Scala, as well as Intellij and made sure to add the Scala plugin.  I also downloaded and installed Spark/winutils.exe which required updating environment variables on my local machine:
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/hadoop_home.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/spark_scala_home.png)
+
+B.) Using the provided source code (https://umkc.app.box.com/s/mq7vvxarrrw2f5z0iukc1wchyyevyqo5), I created the Scala object class WordCount:
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/SparkWordCount.scala.png)
+
+[SparkWordCount.scala](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/src/main/scala/untitled1/SparkWordCount.scala)
