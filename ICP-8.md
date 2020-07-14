@@ -47,3 +47,9 @@ C.) The following output was generated:
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/SortingOutput.png)
 
 Links to [output1](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/output2/part-00000) and [output2](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/output2/part-00001)
+
+3. Learnings
+
+* Installing Scala, IntelliJ, and Spark.
+* Creating my first Scala class with Spark.
+* Using Map-Reduce for Sorting.
