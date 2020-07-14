@@ -12,4 +12,16 @@ B.) Using the provided source code (https://umkc.app.box.com/s/mq7vvxarrrw2f5z0i
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/SparkWordCount.scala.png)
 
-[SparkWordCount.scala](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/src/main/scala/untitled1/SparkWordCount.scala)
+Link to Source Code: [SparkWordCount.scala](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/src/main/scala/untitled1/SparkWordCount.scala)
+
+I used lyrics to my favorite song as my input.txt:
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/SparkWordCountInput.png)
+
+Link to [input.txt](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/input.txt)
+
+Which generated the following output:
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/SparkWordCountOnput.png)
+
+Link to [output.txt](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/output1/part-00001)
