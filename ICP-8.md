@@ -30,4 +30,20 @@ Link to [output.txt](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8
 
 ### Secondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it.
 
-A.) 
+A.) I created the Sorting.scala object class in Intellij:
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/Sorting.scala.png)
+
+Link to [Sorting.scala](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/src/main/scala/untitled1/Sorting.scala)
+
+B.) Below is a screenshot of my input2.txt:
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/SortingInput.png)
+
+Link to [input2.txt](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/input2.txt)
+
+C.) The following output was generated:
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/SortingOutput.png)
+
+Links to [output1](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/output2/part-00000) and [output2](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/output2/part-00001)
