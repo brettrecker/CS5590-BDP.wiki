@@ -1,6 +1,6 @@
-1.) Spark Programming
+## 1.) Spark Programming
 
-Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count).
+### Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count).
 
 A.) I upgraded my Java version on my local machine, downloaded and installed Scala, as well as Intellij and made sure to add the Scala plugin.  I also downloaded and installed Spark/winutils.exe which required updating environment variables on my local machine:
 
@@ -25,3 +25,9 @@ Which generated the following output:
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Screenshots/SparkWordCountOnput.png)
 
 Link to [output.txt](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-8/Source%20Code/output1/part-00001)
+
+## 2.Secondary Sorting in Map Reduce
+
+### Secondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it.
+
+A.) 
