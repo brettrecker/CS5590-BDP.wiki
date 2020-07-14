@@ -72,3 +72,12 @@ Full source code [ICP10.scala](https://github.com/brettrecker/CS5590-BDP/blob/ma
     println("13th Record ----> " + df.take(13).last)
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-10/Screenshots/13th%20record.png)
+
+# Learnings:
+
+* Data Frame
+* Spark SQL
+* Importing data to Spark SQL
+* Union
+* Outer Join
+* Group By
