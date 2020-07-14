@@ -31,3 +31,10 @@ Created the [DepthFirst.scala](https://github.com/brettrecker/CS5590-BDP/blob/ma
 Below is the output:
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-9/Screenshots/DepthFirstOutput.png)
+
+## Learnings:
+
+* K Means Clustering Algorithm
+* Merge Sort Algorithm
+* DepthFirst Search Algorithm
+* Further familiarity with Spark, Scala, and IntelliJ
