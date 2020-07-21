@@ -163,3 +163,7 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
 
     g.vertices.write.mode("overwrite").parquet("vertices")
     g.edges.write.mode("overwrite").parquet("edges")
+
+[Edges Directory](https://github.com/brettrecker/CS5590-BDP/tree/master/ICP-12/SourceCode/edges)
+
+[Vertices Directory](https://github.com/brettrecker/CS5590-BDP/tree/master/ICP-12/SourceCode/vertices)
