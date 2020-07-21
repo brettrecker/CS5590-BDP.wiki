@@ -2,6 +2,19 @@
 
 ## 1. Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
 
+`    val trip_df = spark.read
+      .format("csv")
+      .option("header", "true") //reading the headers
+      .load("201508_trip_data.csv")
+
+    val station_df = spark.read
+      .format("csv")
+      .option("header", "true") //reading the headers
+      .load("201508_station_data.csv")
+
+    trip_df.show(10)
+    station_df.show(10)`
+
 ## 2. Concatenate chunks into list & convert to DataFrame.
 
 ## 3. Remove duplicates.
