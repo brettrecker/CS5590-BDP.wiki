@@ -26,7 +26,7 @@
 
 ## 13. Subgraphs with a condition.
 
-# BONUS PART
+# Bonus Part
 
 ## 1. Vertex degree.
 
