@@ -4,6 +4,11 @@ To start, I installed GraphFrames in Spark by adding the JAR and running the fol
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/install_graph.png)
 
+Also, I added the GraphFrames and GraphX packages to the build.sbt file:
+
+libraryDependencies += "graphframes" % "graphframes" % "0.8.0-spark2.4-s_2.11"
+libraryDependencies += "org.apache.spark" %% "spark-graphx" % "2.3.0"
+
 Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/SourceCode/src/main/scala/untitled1/ICP12.scala)
 
 ## 1. Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
