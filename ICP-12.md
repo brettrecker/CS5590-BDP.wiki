@@ -17,6 +17,8 @@
 
 ## 2. Concatenate chunks into list & convert to DataFrame.
 
+    trip_df.select(concat(col("Start Date"), lit(","), col("End Date")).as("Trip Endpoints")).show(10, false)
+
 ## 3. Remove duplicates.
 
 ## 4. Name Columns.
