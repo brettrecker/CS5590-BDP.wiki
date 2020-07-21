@@ -17,9 +17,13 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
     trip_df.show(10)
     station_df.show(10)
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/1.png)
+
 ## 2. Concatenate chunks into list & convert to DataFrame.
 
     trip_df.select(concat(col("Start Date"), lit(","), col("End Date")).as("Trip Endpoints")).show(10, false)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/2.png)
 
 ## 3. Remove duplicates.
 
@@ -27,6 +31,10 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
     var distinctStation = station_df.dropDuplicates()
     distinctTrip.show()
     distinctStation.show()
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/3.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/3b.png)
 
 ## 4. Name Columns.
 
@@ -59,6 +67,8 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
     rename_distinctTrip.show(10, false)
     rename_distinctStation.show(10, false)
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/5.png)
+
 ## 6. Create vertices.
 
     val vertices = distinctStation.select(col("station_id").as("id"),
@@ -74,32 +84,48 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
 
     val g = GraphFrame(vertices, edges)
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/6.png)
+
 ## 7. Show some vertices.
 
     g.vertices.select("*").orderBy("id").show(10)
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/7.png)
+
 ## 8. Show some edges.
 
     g.edges.groupBy("src", "StartDate", "dst", "EndDate").count().orderBy(desc("count")).show(10)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/8.png)
 
 ## 9. Vertex in-Degree.
 
     val in_degree = g.inDegrees
     in_degree.orderBy(desc("inDegree")).show(10)
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/9.png)
+
 ## 10. Vertex out-Degree.
 
     val out_degree =g.outDegrees
     out_degree.orderBy(desc("outDegree")).show(10)
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/10.png)
+
 ## 11. Apply the motif findings.
 
     val motifs = g.find("(a)-[c]->(d)").show()
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/11.png)
 
 ## 12. Apply Stateful Queries.
 
     g.edges.filter("BikeNumber > 700").show()
     g.edges.filter("ZipCode = 95051").show()
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/12.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/12b.png)
 
 ## 13. Subgraphs with a condition.
 
@@ -108,15 +134,21 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
     val g2 = GraphFrame(v2, e2)
     g2.vertices.select("*").orderBy("id").show(10)
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/13.png)
+
 # Bonus Part
 
 ## 1. Vertex degree.
 
     g.degrees.show(10)
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/B1.png)
+
 ## 2. What are the most common destinations in the dataset from location to location?
 
     g.edges.groupBy("src", "dst").count().orderBy(desc("count")).show(10)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/B2.png)
 
 ## 3. What is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
 
@@ -124,6 +156,8 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
     val outDF = out_degree.orderBy("outDegree")
     val df = inDF.join(outDF, Seq("id")).selectExpr("id", "double(inDegree)/double(outDegree) as degreeRatio")
     df.orderBy(desc("degreeRatio")).limit(10).show()
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-12/Screenshots/B3.png)
 
 ## 4. Save graphs generated to a file.
 
