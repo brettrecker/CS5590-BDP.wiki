@@ -13,7 +13,7 @@
       .load("201508_station_data.csv")
 
     trip_df.show(10)
-    station_df.show(10)`
+    station_df.show(10)
 
 ## 2. Concatenate chunks into list & convert to DataFrame.
 
