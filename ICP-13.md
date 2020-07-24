@@ -1,8 +1,8 @@
 # Graph Frames and GraphX Algorithms - Distributed Collection of Data
 
-Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Source%20Code/src/main/scala/untitled1/ICP13.scala)
+## Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Source%20Code/src/main/scala/untitled1/ICP13.scala)
 
-## 1. Import the dataset as a csv file and create data framesdirectly on import than create graph out of the data frame created.
+### 1. Import the dataset as a csv file and create data framesdirectly on import than create graph out of the data frame created.
 
     val trip = spark.read
       .format("csv")
@@ -44,17 +44,17 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
     v.cache()
     e.cache()
 
-## 2. Triangle Count.
+### 2. Triangle Count.
 
     val stationTC = g.triangleCount.run()
     stationTC.select("id","count").show()
 
-## 3. Find Shortest Paths w.r.t. Landmarks.
+### 3. Find Shortest Paths w.r.t. Landmarks.
 
     val SP = g.shortestPaths.landmarks(Seq("Townsend at 7th","Market at 4th")).run
     SP.show(false)
 
-## 4. Apply Page Rank algorithm on the dataset.
+### 4. Apply Page Rank algorithm on the dataset.
 
     val PG = g.pageRank.resetProbability(0.15).tol(0.01).run()
     PG.vertices.select("id", "pagerank").show()
@@ -63,7 +63,7 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP
     val PG2 = g.pageRank.resetProbability(0.15).maxIter(10).run()
     val PG3 = g.pageRank.resetProbability(0.15).maxIter(10).sourceId("Santa Clara at Almaden").run()
 
-## 5. Save graphs generated to a file.
+### 5. Save graphs generated to a file.
 
     g.vertices.write.mode("overwrite").parquet("vertices13")
     g.edges.write.mode("overwrite").parquet("edges13")
