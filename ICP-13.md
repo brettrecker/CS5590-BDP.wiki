@@ -44,15 +44,21 @@
     v.cache()
     e.cache()
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Screenshots/1.png)
+
 ### 2. Triangle Count.
 
     val stationTC = g.triangleCount.run()
     stationTC.select("id","count").show()
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Screenshots/2.png)
+
 ### 3. Find Shortest Paths w.r.t. Landmarks.
 
     val SP = g.shortestPaths.landmarks(Seq("Townsend at 7th","Market at 4th")).run
     SP.show(false)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Screenshots/3.png)
 
 ### 4. Apply Page Rank algorithm on the dataset.
 
@@ -63,7 +69,13 @@
     val PG2 = g.pageRank.resetProbability(0.15).maxIter(10).run()
     val PG3 = g.pageRank.resetProbability(0.15).maxIter(10).sourceId("Santa Clara at Almaden").run()
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Screenshots/4.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Screenshots/4-2.png)
+
 ### 5. Save graphs generated to a file.
 
     g.vertices.write.mode("overwrite").parquet("vertices13")
     g.edges.write.mode("overwrite").parquet("edges13")
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Screenshots/5.png)
