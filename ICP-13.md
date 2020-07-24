@@ -79,3 +79,17 @@
     g.edges.write.mode("overwrite").parquet("edges13")
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Screenshots/5.png)
+
+Lessons Learned:
+
+* Further experience with GraphFrames and GraphX
+* Triangle Count - Computes the number of triangles passing through each vertex.
+* Shortest Path - Computes shortest paths to the given set of landmark vertices, returning a graph where each vertex attribute is a map containing the shortest-path distance to each reachable landmark.
+* Page Rank - outputs a probability distribution used to represent the likelihood that a person randomly clicking on links will arrive at any particular page
+
+Resources:
+
+https://spark.apache.org/docs/latest/api/java/org/apache/spark/graphx/lib/TriangleCount.html
+https://spark.apache.org/docs/2.2.1/api/java/org/apache/spark/graphx/lib/ShortestPaths.html
+http://www.openkb.info/2016/03/understanding-pagerank-algorithm-in.html
+https://umkc.app.box.com/s/g3fqabmanmm5f11hlnn6chgr59wmhp8t
