@@ -1,0 +1,69 @@
+# Graph Frames and GraphX Algorithms - Distributed Collection of Data
+
+Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-13/Source%20Code/src/main/scala/untitled1/ICP13.scala)
+
+## 1. Import the dataset as a csv file and create data framesdirectly on import than create graph out of the data frame created.
+
+    val trip = spark.read
+      .format("csv")
+      .option("header", "true") //reading the headers
+      .load("201508_trip_data.csv")
+      .toDF()
+
+    val station = spark.read
+      .format("csv")
+      .option("header", "true") //reading the headers
+      .load("201508_station_data.csv")
+      .toDF()
+
+    trip.printSchema()
+    station.printSchema()
+
+    trip.createOrReplaceTempView("trip")
+    station.createOrReplaceTempView("station")
+    val nstation = spark.sql("select * from station")
+    val ntrips = spark.sql("select * from trip")
+
+    val v = nstation
+      .withColumnRenamed("name","id").distinct()
+    val e = ntrips
+      .withColumnRenamed("Trip ID", "TripID")
+      .withColumnRenamed("Duration", "Duration")
+      .withColumnRenamed("Start Date", "StartDate")
+      .withColumnRenamed("Start Station", "src")
+      .withColumnRenamed("Start Terminal", "StartTerminal")
+      .withColumnRenamed("End Date", "EndDate")
+      .withColumnRenamed("End Station", "dst")
+      .withColumnRenamed("End Terminal", "EndTerminal")
+      .withColumnRenamed("Bike #", "BikeNumber")
+      .withColumnRenamed("Subscriber Type", "SubscriberType")
+      .withColumnRenamed("Zip Code", "ZipCode")
+
+    val g = GraphFrame(v, e)
+
+    v.cache()
+    e.cache()
+
+## 2. Triangle Count.
+
+    val stationTC = g.triangleCount.run()
+    stationTC.select("id","count").show()
+
+## 3. Find Shortest Paths w.r.t. Landmarks.
+
+    val SP = g.shortestPaths.landmarks(Seq("Townsend at 7th","Market at 4th")).run
+    SP.show(false)
+
+## 4. Apply Page Rank algorithm on the dataset.
+
+    val PG = g.pageRank.resetProbability(0.15).tol(0.01).run()
+    PG.vertices.select("id", "pagerank").show()
+    PG.edges.select("src", "dst", "weight").show()
+
+    val PG2 = g.pageRank.resetProbability(0.15).maxIter(10).run()
+    val PG3 = g.pageRank.resetProbability(0.15).maxIter(10).sourceId("Santa Clara at Almaden").run()
+
+## 5. Save graphs generated to a file.
+
+    g.vertices.write.mode("overwrite").parquet("vertices13")
+    g.edges.write.mode("overwrite").parquet("edges13")
