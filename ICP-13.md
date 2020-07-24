@@ -82,7 +82,7 @@
 
 ### Lessons Learned:
 
-* Further experience with GraphFrames and GraphX
+* Further experience with **GraphFrames** and **GraphX**
 * **Triangle Count** - Computes the number of triangles passing through each vertex.
 * **Shortest Path** - Computes shortest paths to the given set of landmark vertices, returning a graph where each vertex attribute is a map containing the shortest-path distance to each reachable landmark.
 * **Page Rank** - outputs a probability distribution used to represent the likelihood that a person randomly clicking on links will arrive at any particular page
