@@ -123,11 +123,6 @@ object RandomForestClassificationExample {
     val sameModel = RandomForestModel.load(sc, "target/tmp/myRandomForestClassificationModel")
     // $example off$
 
-    sc.stop()
-  }
-}
-// scalastyle:on println
-
 ## 2. Clustering:
 
 ### a. KMeans
@@ -135,8 +130,6 @@ object RandomForestClassificationExample {
 object KMeansExample {
 
   def main(args: Array[String]) {
-
-
 
     val conf = new SparkConf().setAppName("Samples").setMaster("local")
     val sc = new SparkContext(conf)
@@ -161,9 +154,6 @@ object KMeansExample {
     // $example off$
 
     sc.stop()
-  }
-}
-// scalastyle:on println
 
 ## 3. Regression:
 
@@ -208,6 +198,3 @@ object LogisticRegressionWithLBFGSExample {
     // $example off$
 
     sc.stop()
-  }
-}
-// scalastyle:on println
