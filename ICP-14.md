@@ -34,8 +34,6 @@ object NaiveBayesExample {
     // $example off$
 
     sc.stop()
-  }
-}
 
 ### b. Decision Tree
 
