@@ -237,3 +237,11 @@ object KMeansExample {
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/5_logistic_regression.png)
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/5b_logistic_regression.png)
+
+Lessons Learned:
+
+* Machine Learning with Scala and Spark
+* MLlib
+* Clustering
+* Classification
+* Regression
