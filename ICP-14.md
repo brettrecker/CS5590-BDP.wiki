@@ -77,8 +77,6 @@ object DecisionTreeClassificationExample {
     // $example off$
 
     sc.stop()
-  }
-}
 
 ### c. Random Forest
 
