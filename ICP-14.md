@@ -34,6 +34,10 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/tree/master/ICP
 		// $example off$
 
 		sc.stop()
+	  }
+	}
+
+	// scalastyle:on println
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/1_naive_bayes.png)
 
