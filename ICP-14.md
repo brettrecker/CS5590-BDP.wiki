@@ -87,6 +87,10 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/tree/master/ICP
 	}
 	// scalastyle:on println
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/2_decision_tree.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/2b_decision_tree.png)
+
 ### c. Random Forest
 
 	object RandomForestClassificationExample {
@@ -135,6 +139,11 @@ Link to [source code.](https://github.com/brettrecker/CS5590-BDP/tree/master/ICP
 	}
 	// scalastyle:on println
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/3_random_forest.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/3b_random_forest.png)
+
+
 ## 2. Clustering:
 
 ### a. KMeans
@@ -173,6 +182,10 @@ object KMeansExample {
 	  }
 	}
 	// scalastyle:on println
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/4_k_means.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/4b_k_means.png)
 
 ## 3. Regression:
 
@@ -220,3 +233,7 @@ object KMeansExample {
 	  }
 	}
 	// scalastyle:on println
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/5_logistic_regression.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/5b_logistic_regression.png)
