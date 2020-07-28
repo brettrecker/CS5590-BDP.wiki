@@ -35,6 +35,8 @@ object NaiveBayesExample {
 
     sc.stop()
 
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/ICP-14/Screenshots/1_naive_bayes.png)
+
 ### b. Decision Tree
 
 object DecisionTreeClassificationExample {
