@@ -4,13 +4,13 @@
 
 ### a. Perform Page Rank
 
-Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Source%20Code/src/main/scala/projectexam2.scala)
+**Link to [source code.](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Source%20Code/src/main/scala/projectexam2.scala)**
 
 Before the Page Rank algorithm can be run, the vertices and edges dataset needed to be determined:
 
-Edges: [Group Edges](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Source%20Code/group-edges.csv)
+**Edges: [Group Edges](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Source%20Code/group-edges.csv)**
 
-Vertices: [Meta Groups](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Source%20Code/meta-groups.csv)
+**Vertices: [Meta Groups](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Source%20Code/meta-groups.csv)**
 
 Once this was determined, I set up the Spark project in Scala:
 
