@@ -55,4 +55,50 @@ Below is the schema output for both:
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/2_vertices_schema.png)
 
+The last step before setting up the Graph Frame was to rename the edges and vertices columns to include src, dst, and id:
+
+    //rename vertices columns to include id
+    val v = vertices_df
+      .withColumnRenamed("group_id", "id")
+
+    //rename edges columns to include src, dst, and rename weight
+    val e = edges_df
+      .withColumnRenamed("group1", "src")
+      .withColumnRenamed("group2", "dst")
+      .withColumnRenamed("weight", "weight2")
+
+    //create the graph frame using the vertices and edges
+    val g = GraphFrame(v, e)
+
+Once the graph frame was set up, I displayed the vertices and edges:
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/3_vertices_data_frame.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/4_edges_data_frame.png)
+
+At this point, I was able to perform page rank:
+
+    //Run PageRank until convergence to tolerance "tol"
+    val PG = g.pageRank.resetProbability(0.15).tol(0.01).run()
+    //Display resulting pageranks and final edge weights
+    println("===== Display pageranks after running until convergence to tolerance 'tol' =====")
+    PG.vertices.select("id", "pagerank").sort(desc("pagerank")).show()
+    println("===== Display final edge weights after running until convergence to tolerance 'tol' =====")
+    PG.edges.select("src", "dst", "weight").sort(desc("weight")).show()
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/5_pagerank1.png)
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/6_weights.png)
+
+    //Run PageRank for a fixed number of iterations (10)
+    val PG2 = g.pageRank.resetProbability(0.15).maxIter(10).run()
+    //Display resulting pageranks
+    println("===== Display pageranks after running for a fixed number of iterations (10) =====")
+    PG2.vertices.select("id", "pagerank").sort(desc("pagerank")).show()
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/7_pagerank2.png)
+
+
+![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/8_pagerank3.png)
+
 ### b. State importance of using graphx on the chosen dataset
