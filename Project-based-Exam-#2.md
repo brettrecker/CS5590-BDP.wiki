@@ -14,18 +14,18 @@ Before the Page Rank algorithm can be run, the vertices and edges dataset needed
 
 Once this was determined, I set up the Spark project in Scala:
 
-  def main(args: Array[String]) {
-    System.setProperty("hadoop.home.dir", "C:\\winutils")
-    val conf = new SparkConf().setMaster("local").setAppName("projectexam2")
-    val sc = new SparkContext(conf)
-    val spark = SparkSession
-      .builder()
-      .appName("Project Exam 2-4 - Spark Graphx Task")
-      .config(conf = conf)
-      .getOrCreate()
+`  def main(args: Array[String]) {`
+    `System.setProperty("hadoop.home.dir", "C:\\winutils")`
+    `val conf = new SparkConf().setMaster("local").setAppName("projectexam2")`
+    `val sc = new SparkContext(conf)`
+    `val spark = SparkSession`
+      `.builder()`
+      `.appName("Project Exam 2-4 - Spark Graphx Task")`
+      `.config(conf = conf)`
+      `.getOrCreate()`
 
-    Logger.getLogger("org").setLevel(Level.ERROR)
-    Logger.getLogger("akka").setLevel(Level.ERROR)
+    `Logger.getLogger("org").setLevel(Level.ERROR)`
+    `Logger.getLogger("akka").setLevel(Level.ERROR)`
 
 Next, the dataset csv files we loaded directly into a dataframe:
 
