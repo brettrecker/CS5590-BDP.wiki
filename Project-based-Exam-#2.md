@@ -98,7 +98,13 @@ At this point, I was able to perform page rank:
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/7_pagerank2.png)
 
+    //Ran PageRank personalized for vertex "19654655"
+    val PG3 = g.pageRank.resetProbability(0.15).maxIter(10).sourceId("19654655").run()
+    //Display resulting pageranks
+    println("===== Display pageranks after running for vertex '19654655' =====")
+    PG3.vertices.select("id", "pagerank").show()
 
 ![](https://github.com/brettrecker/CS5590-BDP/blob/master/Project%202/Screenshots/8_pagerank3.png)
 
 ### b. State importance of using graphx on the chosen dataset
+
