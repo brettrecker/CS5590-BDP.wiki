@@ -110,3 +110,12 @@ At this point, I was able to perform page rank:
 
 ### b. State importance of using graphx on the chosen dataset
 
+GraphX allows us to build a graph frame with our Nashville meetup data and easily determine probability distribution of each ID being selected when traversing the graph.  As you can see in the results above, Agile Nashville User Group has the highest probability, followed up by Â¡Diablos Que Bailan! (Salsa Nashville), and Nashville Music Programmers.  Also, running the PageRank algorithm through 10 iterations did not have an effect on our results.
+
+# 5. Explain the following questions in the context of your final class project. (Mandatory for all students individually)
+
+### A. Explain the idea of your work done for this Exam briefly.
+### B. Explain the usage of the above all questions in today’s World.
+### C. Mention the portion of the project clearly which you have worked.
+### D. What challenges you faced during the development process.
+### E. Explain the milestones of your project and briefly discuss how did you integrate your part (e.g. based on queries etc.) with other team member work and what issues you faced e.g. compatibility.
