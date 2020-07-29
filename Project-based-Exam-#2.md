@@ -134,9 +134,14 @@ The most difficult part was reviewing the Nashville-meetup Kaggle link and deter
 Our Project was split up as follows:
 
 **Gabriella Willis**  | Hadoop MapReduce Algorithm
+
 **Elizabeth Nastoff** | Spark Data Frames (Parts A and B)
+
 **Jun**               | Spark Data Frames (Parts C and D)
+
 **Uyen Dang**         | Spark Streaming Task
+
 **Brett Recker**      | GraphX
+
 
 
