@@ -131,3 +131,12 @@ The most difficult part was reviewing the Nashville-meetup Kaggle link and deter
 
 ### E. Explain the milestones of your project and briefly discuss how did you integrate your part (e.g. based on queries etc.) with other team member work and what issues you faced e.g. compatibility.
 
+Our Project was split up as follows:
+
+**Gabriella Willis**  | Hadoop MapReduce Algorithm
+**Elizabeth Nastoff** | Spark Data Frames (Parts A and B)
+**Jun**               | Spark Data Frames (Parts C and D)
+**Uyen Dang**         | Spark Streaming Task
+**Brett Recker**      | GraphX
+
+
