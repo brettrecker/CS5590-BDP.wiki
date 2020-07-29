@@ -115,7 +115,19 @@ GraphX allows us to build a graph frame with our Nashville meetup data and easil
 # 5. Explain the following questions in the context of your final class project. (Mandatory for all students individually)
 
 ### A. Explain the idea of your work done for this Exam briefly.
+I reviewed the data set and decided to us the group-edges.csv file for the edges of my graph as this seemed the most logic.  It contains the data of all connected vertices as well as the weight.  Next, I chose meta-groups.csv as the vertices of my graph since it contained the information of each vertex found in the group-edges.csv.  From there, I simply applied the page rank algorithm in the same fashion that we did on ICP-13.
+
 ### B. Explain the usage of the above all questions in today’s World.
+
+PageRank is a very powerful algorithm that can be used in machine learning to predict how a graph is traversed.  This type of information is very important when it comes to loading vertices/metadata in memory, predicting routes, and provides an overall understanding of the data/graph.
+
 ### C. Mention the portion of the project clearly which you have worked.
+
+I completed task 4 as specified in this wiki.  This included all the coding in Intellij using Scala and Spark, setting up the wiki, and providing a video explanation of the work completed.
+
 ### D. What challenges you faced during the development process.
+
+The most difficult part was reviewing the Nashville-meetup Kaggle link and determining which csv files to use as the edges and vertices.  Once this was determined I reference ICP 13 and was able to get this completed.
+
 ### E. Explain the milestones of your project and briefly discuss how did you integrate your part (e.g. based on queries etc.) with other team member work and what issues you faced e.g. compatibility.
+
